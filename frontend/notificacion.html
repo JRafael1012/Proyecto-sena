@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notificaciones - Finanzas Bachiller</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/header_footer.css">
+    <link rel="stylesheet" href="css/panel.css">
+    <link rel="stylesheet" href="css/notificacion.css">
+</head>
+<body>
+
+<div id="header"></div>
+
+<div class="panel-wrapper">
+
+    <!-- Botón menú móvil -->
+    <button id="sidebar-toggle" class="sidebar-toggle" aria-label="Abrir menú">☰</button>
+
+    <!-- SIDEBAR (igual al panel) -->
+    <aside class="panel-sidebar">
+        <div class="sidebar-logo">
+            <div class="sidebar-icon">💰</div>
+            <span>Finanzas</span>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="panel.html" class="sidebar-link">
+                <span class="sidebar-link-icon">📊</span> Dashboard
+            </a>
+            <a href="lista.html" class="sidebar-link">
+                <span class="sidebar-link-icon">📋</span> Registros
+            </a>
+            <a href="agendamiento.html" class="sidebar-link">
+                <span class="sidebar-link-icon">📅</span> Agendar
+            </a>
+            <a href="notificacion.html" class="sidebar-link active">
+                <span class="sidebar-link-icon">🔔</span> Notificaciones
+            </a>
+        </nav>
+        <a href="index.html" class="sidebar-logout">🚪 Cerrar sesión</a>
+    </aside>
+
+    <!-- CONTENIDO -->
+    <main class="panel-main">
+
+        <div class="panel-topbar" data-aos="fade-down">
+            <div>
+                <h1>Notificaciones</h1>
+                <p>Estado de tus procesos y alertas del sistema</p>
+            </div>
+        </div>
+
+        <!-- Cards de notificación -->
+        <div class="notif-grid">
+
+            <div class="notif-card exito" data-aos="fade-up" data-aos-delay="0">
+                <div class="notif-icono">✅</div>
+                <div class="notif-body">
+                    <h3>Registro exitoso</h3>
+                    <p>La reserva fue creada correctamente.</p>
+                    <span class="notif-time">Hace 5 minutos</span>
+                </div>
+                <a href="panel.html" class="notif-btn">Ver panel →</a>
+            </div>
+
+            <div class="notif-card error" data-aos="fade-up" data-aos-delay="100">
+                <div class="notif-icono">❌</div>
+                <div class="notif-body">
+                    <h3>Datos inválidos</h3>
+                    <p>Verifique los campos del formulario.</p>
+                    <span class="notif-time">Hace 10 minutos</span>
+                </div>
+                <a href="agendamiento.html" class="notif-btn">Corregir →</a>
+            </div>
+
+            <div class="notif-card advertencia" data-aos="fade-up" data-aos-delay="200">
+                <div class="notif-icono">⚠️</div>
+                <div class="notif-body">
+                    <h3>Acción pendiente</h3>
+                    <p>Debe completar la información de su perfil.</p>
+                    <span class="notif-time">Hace 1 hora</span>
+                </div>
+                <a href="#" class="notif-btn">Completar →</a>
+            </div>
+
+            <div class="notif-card informacion" data-aos="fade-up" data-aos-delay="300">
+                <div class="notif-icono">ℹ️</div>
+                <div class="notif-body">
+                    <h3>Proceso iniciado</h3>
+                    <p>El proceso fue iniciado correctamente.</p>
+                    <span class="notif-time">Ayer</span>
+                </div>
+                <a href="#" class="notif-btn">Ver más →</a>
+            </div>
+
+            <div class="notif-card alerta" data-aos="fade-up" data-aos-delay="400">
+                <div class="notif-icono">💸</div>
+                <div class="notif-body">
+                    <h3>Gasto elevado detectado</h3>
+                    <p>Tus gastos superaron el límite recomendado este mes.</p>
+                    <span class="notif-time">Hace 2 días</span>
+                </div>
+                <a href="lista.html" class="notif-btn">Ver registros →</a>
+            </div>
+
+            <div class="notif-card exito" data-aos="fade-up" data-aos-delay="500">
+                <div class="notif-icono">🎯</div>
+                <div class="notif-body">
+                    <h3>Meta alcanzada</h3>
+                    <p>¡Felicitaciones! Alcanzaste tu meta de ahorro mensual.</p>
+                    <span class="notif-time">Hace 3 días</span>
+                </div>
+                <a href="panel.html" class="notif-btn">Ver panel →</a>
+            </div>
+
+        </div>
+
+    </main>
+</div>
+
+<div id="footer"></div>
+<button id="btn-arriba" onclick="window.scrollTo({top:0, behavior:'smooth'})">↑</button>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>

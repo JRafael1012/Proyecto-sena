@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel - Finanzas Bachiller</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/header_footer.css">
+    <link rel="stylesheet" href="css/panel.css">
+</head>
+<body>
+
+<div id="header"></div>
+
+<div class="panel-wrapper">
+
+    <!-- Botón menú móvil -->
+    <button id="sidebar-toggle" class="sidebar-toggle" aria-label="Abrir menú">☰</button>
+
+    <!-- SIDEBAR -->
+    <aside class="panel-sidebar">
+        <div class="sidebar-logo">
+            <div class="sidebar-icon">💰</div>
+            <span>Finanzas</span>
+        </div>
+
+        <nav class="sidebar-nav">
+            <a href="panel.html" class="sidebar-link active">
+                <span class="sidebar-link-icon">📊</span>
+                Dashboard
+            </a>
+            <a href="lista.html" class="sidebar-link">
+                <span class="sidebar-link-icon">📋</span>
+                Registros
+            </a>
+            <a href="agendamiento.html" class="sidebar-link">
+                <span class="sidebar-link-icon">📅</span>
+                Agendar
+            </a>
+            <a href="notificacion.html" class="sidebar-link">
+                <span class="sidebar-link-icon">🔔</span>
+                Notificaciones
+            </a>
+        </nav>
+
+        <a href="index.html" class="sidebar-logout">
+            🚪 Cerrar sesión
+        </a>
+    </aside>
+
+    <!-- CONTENIDO -->
+    <main class="panel-main">
+
+        <!-- Header del panel -->
+        <div class="panel-topbar" data-aos="fade-down">
+            <div>
+                <h1>Dashboard Principal</h1>
+                <p>Bienvenido de nuevo, <strong>Administrador</strong></p>
+            </div>
+            <div class="panel-fecha">
+                📅 <span id="fecha-hoy"></span>
+            </div>
+        </div>
+
+        <!-- Cards estadísticas -->
+        <div class="panel-stats" data-aos="fade-up">
+            <div class="stat-card verde">
+                <div class="stat-icono">💰</div>
+                <div class="stat-info">
+                    <span class="stat-num">$280.000</span>
+                    <span class="stat-label">Total ingresos</span>
+                </div>
+            </div>
+            <div class="stat-card rojo">
+                <div class="stat-icono">💸</div>
+                <div class="stat-info">
+                    <span class="stat-num">$120.000</span>
+                    <span class="stat-label">Total gastos</span>
+                </div>
+            </div>
+            <div class="stat-card azul">
+                <div class="stat-icono">🏦</div>
+                <div class="stat-info">
+                    <span class="stat-num">$160.000</span>
+                    <span class="stat-label">Balance actual</span>
+                </div>
+            </div>
+            <div class="stat-card ambar">
+                <div class="stat-icono">📋</div>
+                <div class="stat-info">
+                    <span class="stat-num">50</span>
+                    <span class="stat-label">Total registros</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Banner + acciones rápidas -->
+        <div class="panel-grid" data-aos="fade-up">
+
+            <div class="panel-banner">
+                <img src="img/banner de la pgina.png" alt="Banner">
+                <div class="panel-banner-overlay">
+                    <h2>¡Controla tus finanzas!</h2>
+                    <p>Registra tus movimientos y alcanza tus metas.</p>
+                    <a href="lista.html" class="btn-banner">Ver registros →</a>
+                </div>
+            </div>
+
+            <div class="panel-acciones">
+                <h3>Acciones rápidas</h3>
+                <a href="lista.html" class="accion-btn">
+                    <span>📋</span> Nuevo registro
+                </a>
+                <a href="agendamiento.html" class="accion-btn">
+                    <span>📅</span> Agendar clase
+                </a>
+                <a href="notificacion.html" class="accion-btn">
+                    <span>🔔</span> Ver notificaciones
+                </a>
+                <a href="servicios.html" class="accion-btn">
+                    <span>⚡</span> Explorar servicios
+                </a>
+            </div>
+
+        </div>
+
+        <!-- Últimos registros -->
+        <div class="panel-tabla" data-aos="fade-up">
+            <div class="tabla-header">
+                <h3>Últimos movimientos</h3>
+                <a href="lista.html" class="ver-todos">Ver todos →</a>
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Concepto</th>
+                        <th>Monto</th>
+                        <th>Fecha</th>
+                        <th>Tipo</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Útiles escolares</td>
+                        <td>$10.000</td>
+                        <td>10/05/2026</td>
+                        <td><span class="badge-gasto">Gasto</span></td>
+                    </tr>
+                    <tr>
+                        <td>Mesada</td>
+                        <td>$28.000</td>
+                        <td>12/05/2026</td>
+                        <td><span class="badge-ingreso">Ingreso</span></td>
+                    </tr>
+                    <tr>
+                        <td>Transporte</td>
+                        <td>$5.000</td>
+                        <td>14/05/2026</td>
+                        <td><span class="badge-gasto">Gasto</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </main>
+</div>
+
+<div id="footer"></div>
+<button id="btn-arriba" onclick="window.scrollTo({top:0, behavior:'smooth'})">↑</button>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="js/script.js"></script>
+<script>
+    // Fecha actual
+    const fecha = new Date();
+    document.getElementById("fecha-hoy").textContent = fecha.toLocaleDateString("es-CO", {
+        weekday: "long", year: "numeric", month: "long", day: "numeric"
+    });
+</script>
+
+</body>
+</html>

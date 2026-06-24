@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registros - Finanzas Bachiller</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/header_footer.css">
+    <link rel="stylesheet" href="css/panel.css">
+    <link rel="stylesheet" href="css/lista.css">
+</head>
+<body>
+
+<div id="header"></div>
+
+<div class="panel-wrapper">
+
+    <!-- Botón menú móvil -->
+    <button id="sidebar-toggle" class="sidebar-toggle" aria-label="Abrir menú">☰</button>
+
+    <!-- SIDEBAR -->
+    <aside class="panel-sidebar">
+        <div class="sidebar-logo">
+            <div class="sidebar-icon">💰</div>
+            <span>Finanzas</span>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="panel.html" class="sidebar-link">
+                <span class="sidebar-link-icon">📊</span> Dashboard
+            </a>
+            <a href="lista.html" class="sidebar-link active">
+                <span class="sidebar-link-icon">📋</span> Registros
+            </a>
+            <a href="agendamiento.html" class="sidebar-link">
+                <span class="sidebar-link-icon">📅</span> Agendar
+            </a>
+            <a href="notificacion.html" class="sidebar-link">
+                <span class="sidebar-link-icon">🔔</span> Notificaciones
+            </a>
+        </nav>
+        <a href="index.html" class="sidebar-logout">🚪 Cerrar sesión</a>
+    </aside>
+
+    <!-- CONTENIDO -->
+    <main class="panel-main">
+
+        <div class="panel-topbar" data-aos="fade-down">
+            <div>
+                <h1>Historial de Registros</h1>
+                <p>Administra tus ingresos y gastos</p>
+            </div>
+            <a href="#" class="lista-btn-nuevo">➕ Nuevo registro</a>
+        </div>
+
+        <!-- Stats rápidas -->
+        <div class="lista-stats" data-aos="fade-up">
+            <div class="lista-stat verde">
+                <span class="lista-stat-num">$28.000</span>
+                <span class="lista-stat-label">Total ingresos</span>
+            </div>
+            <div class="lista-stat rojo">
+                <span class="lista-stat-num">$10.000</span>
+                <span class="lista-stat-label">Total gastos</span>
+            </div>
+            <div class="lista-stat azul">
+                <span class="lista-stat-num">$18.000</span>
+                <span class="lista-stat-label">Balance</span>
+            </div>
+            <div class="lista-stat ambar">
+                <span class="lista-stat-num">2</span>
+                <span class="lista-stat-label">Registros</span>
+            </div>
+        </div>
+
+        <!-- Buscador y filtros -->
+        <div class="lista-toolbar" data-aos="fade-up">
+            <div class="lista-search">
+                <span>🔍</span>
+                <input type="text" id="buscador" placeholder="Buscar registros...">
+            </div>
+            <select class="lista-filtro">
+                <option value="">Todos</option>
+                <option value="ingreso">Ingresos</option>
+                <option value="gasto">Gastos</option>
+            </select>
+        </div>
+
+        <!-- Tabla -->
+        <div class="lista-tabla" data-aos="fade-up">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Concepto</th>
+                        <th>Monto</th>
+                        <th>Fecha</th>
+                        <th>Tipo</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Útiles escolares</td>
+                        <td class="monto-gasto">- $10.000</td>
+                        <td>10/05/2026</td>
+                        <td><span class="badge-gasto">Gasto</span></td>
+                        <td class="acciones-td">
+                            <button class="btn-tabla editar">✏️</button>
+                            <button class="btn-tabla eliminar">🗑️</button>
+                            <button class="btn-tabla ver">👁️</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Mesada de mi padre</td>
+                        <td class="monto-ingreso">+ $28.000</td>
+                        <td>12/05/2026</td>
+                        <td><span class="badge-ingreso">Ingreso</span></td>
+                        <td class="acciones-td">
+                            <button class="btn-tabla editar">✏️</button>
+                            <button class="btn-tabla eliminar">🗑️</button>
+                            <button class="btn-tabla ver">👁️</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </main>
+</div>
+
+<div id="footer"></div>
+<button id="btn-arriba" onclick="window.scrollTo({top:0, behavior:'smooth'})">↑</button>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>

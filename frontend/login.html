@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesión - Finanzas Bachiller</title>
+
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+
+<!-- AOS Animaciones -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<!-- CSS ***///Siempre debe estar css/headader_foter.css\\\\*** -->
+<link rel="stylesheet" href="css/header_footer.css"> 
+<link rel="stylesheet" href="css/login.css">
+
+</head>
+<body>
+
+
+<!-- HEADER -->
+<div id="header"></div>
+
+
+
+<!-- MAIN -->
+<main class="login-main">
+
+    <!-- Video de fondo -->
+    <div class="login-video-bg">
+        <video autoplay muted loop playsinline>
+            <source src="video/institucional.mp4" type="video/mp4">
+        </video>
+        <div class="login-overlay"></div>
+    </div>
+
+    <!-- Contenido -->
+    <div class="login-contenido">
+
+        <!-- Lado izquierdo -->
+        <div class="login-info" data-aos="fade-right">
+
+            <span class="hero-etiqueta">🎓 Proyecto SENA 2026</span>
+
+            <h1>Bienvenido de<br><span class="highlight">nuevo</span></h1>
+
+            <p>Gestiona tus finanzas de forma inteligente. Inicia sesión para acceder a tu panel personal.</p>
+
+            <div class="login-features">
+                <div class="login-feature">
+                    <span>💰</span>
+                    <p>Control de gastos</p>
+                </div>
+                <div class="login-feature">
+                    <span>📈</span>
+                    <p>Reportes financieros</p>
+                </div>
+                <div class="login-feature">
+                    <span>🎯</span>
+                    <p>Metas de ahorro</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Formulario -->
+        <div class="login-card" data-aos="fade-left">
+
+            <div class="login-card-header">
+                <img src="img/RDV_systems logo 200x200px.png" alt="Logo" width="55">
+                <h2>Iniciar Sesión</h2>
+                <p>Ingresa tus credenciales</p>
+            </div>
+
+            <!-- Mensaje error -->
+            <div id="login-error" class="login-mensaje error" style="display:none">
+                ❌ Correo o contraseña incorrectos
+            </div>
+
+            <!-- Mensaje éxito -->
+            <div id="login-exito" class="login-mensaje exito" style="display:none">
+                ✅ Ingresando al sistema...
+            </div>
+
+            <form id="loginForm" novalidate>
+
+                <div class="grupo-formulario">
+                    <label for="usuario">Correo electrónico</label>
+                    <input id="usuario"
+                           type="email"
+                           placeholder="correo@ejemplo.com"
+                           autocomplete="email"
+                           required>
+                </div>
+
+                <div class="grupo-formulario">
+                    <label for="password">Contraseña</label>
+                    <div class="input-password">
+                        <input id="password"
+                               type="password"
+                               placeholder="••••••••"
+                               autocomplete="current-password"
+                               required>
+                        <button type="button" id="togglePassword" class="btn-toggle-pass">
+                            👁️
+                        </button>
+                    </div>
+                </div>
+
+                <div class="login-opciones">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="recordar">
+                        Recordarme
+                    </label>
+                    <a href="#" class="link-olvide">¿Olvidaste tu contraseña?</a>
+                </div>
+
+                <button type="submit" class="btn-principal w-full" id="btn-login">
+                    Ingresar al sistema
+                </button>
+
+            </form>
+
+            <p class="login-registro">
+                ¿No tienes cuenta?
+                <a href="registro.html">Regístrate aquí</a>
+            </p>
+
+        </div>
+
+    </div>
+
+</main>
+<!-- FOOTER dinámico -->
+ 
+<div id="footer"></div>
+
+<!-- Botón volver arriba -->
+<button id="btn-arriba" onclick="window.scrollTo({top:0, behavior:'smooth'})">↑</button>
+
+<!-- AOS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<!-- JS global -->
+<script src="js/script.js"></script>
+
+</body>
+</html>
